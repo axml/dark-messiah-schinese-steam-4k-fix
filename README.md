@@ -21,8 +21,8 @@
 ## 🛠️ 本次修补与 4K 适配内容
 
 ### 1. SteamPipe VPK 无损适配
-- 保留 Steam 原版主程序 `mm.exe`、`bin\` 与 `vpks\`，仅以散装资源方式覆盖 `mm\resource\` 与 `mm\scripts\`（Source 引擎散装文件优先级高于 VPK）。
-- 保留 4GB 补丁（Large Address Aware）兼容，不破坏 Steam 启动校验。
+- 不包含也不替换 Steam 原版主程序 `mm.exe`、`bin\` 与 `vpks\`，仅以散装资源方式覆盖 `mm\resource\` 与 `mm\scripts\`（Source 引擎散装文件优先级高于 VPK）。
+- 不会影响 Steam 启动校验，也不会覆盖玩家自行给 `mm.exe` 打好的 4GB 补丁。
 
 ### 2. 文本、编码与标签纠错
 - **修复 224 处 `U+E6A3`（``）乱码换行符**：将成对乱码还原为标准字面量 `\n`（`mm_itemnames_schinese.txt` 修复 88 处，10 个关卡 `system_strings_lvl_*.txt` 修复 136 处）。
@@ -79,19 +79,15 @@
 ## 🖥️ Win11 + 4K 实测推荐配置（防启动失败与闪退）
 
 1. **打 4GB 补丁（必做）**
-   - 备份 Steam 根目录的 `mm.exe`，使用 [NTCore 4GB Patch](https://ntcore.com/?page_id=371) 为 `mm.exe` 开启 `Large Address Aware`，减少读图/战斗内存溢出闪退。
+   - 备份 Steam 根目录的 `mm.exe`，自行使用 [NTCore 4GB Patch](https://ntcore.com/?page_id=371) 为 `mm.exe` 开启 `Large Address Aware`，减少读图/战斗内存溢出闪退。
 2. **Steam 启动选项**（右键游戏 → 属性 → 通用 → 启动选项，分辨率按屏幕实际修改）：
    ```text
    -windowed -noborder -w 3840 -h 2160 +datacachesize "128" +fps_max 60 +map_background none +mat_forcemanagedtextureintohardware 0
    ```
    - 如想跳过开场动画，可额外加上 `-novid`。
-3. **`mm.exe` 兼容性设置**
-   - 右键 `mm.exe` → 属性 → 兼容性：勾选 **禁用全屏优化**、**以管理员身份运行此程序**（若仍无法启动，可再勾选 **Windows XP (Service Pack 3)** 兼容模式）。
-4. **游戏内与覆盖软件**
-   - 视频设置中**关闭 HDR**，贴图/模型细节设为 **中或高**；关闭 Steam 游戏内覆盖及 MSI Afterburner / RivaTuner 等第三方帧数监控软件。
-5. **常见问题急救**
+3. **常见问题与注意事项**
    - **防止卡死只能注销电脑**：按 `Ctrl + Shift + Esc` 打开任务管理器 → 设置 → 勾选 **置于顶层**。
-   - **退出游戏后系统变卡**：先在任务管理器“详细信息”中检查并结束残留的 `mm.exe`；若无残留，按 **`Win + Ctrl + Shift + B`** 重启显卡驱动即可瞬间恢复流畅。
+   - **退出游戏后系统变卡**：老游戏退出后偶尔会出现系统发卡的情况，可先在任务管理器“详细信息”中检查是否有残留的 `mm.exe` 进程；若无残留仍卡顿，目前未找到稳定有效的快捷恢复方法，重启电脑可恢复。
    - **退出后多出法语输入法**：育碧/Arkane 原版祖传 Bug，按 `Win + 空格` 切回即可，重启电脑会自动消失。
    - **配置改坏无法进游戏**：打开注册表编辑器删除 `HKEY_CURRENT_USER\Software\Valve\Source\mm\Settings`。
 
