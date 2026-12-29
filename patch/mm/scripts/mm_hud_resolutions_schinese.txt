@@ -1,0 +1,811 @@
+"Resolutions"
+{
+	
+	"800x600" 	""
+	"1024x720" 	""
+	"1280x960" 	""
+	"1600x1200" 	""
+
+
+// WARNING : NO '_' in panel names
+
+	"hud800x600"
+	{
+		"Objectives" 	"C B_Belt 370 389"
+
+		"Tutorial" 	"C B_TutorialB 500 300" // Where tutorial is displayed
+		"TutorialB" 	"C B 500 350"		// just to help setting up the tutorial panel
+		
+		"Stealth" 	"C C 43 43"
+		"Hint2" 	"C B_Stealth 400 150"
+		"Combine" 	"C 100 510 81"
+
+		"SkillPoints" 	"R T 80 55"
+		"ExitPanel" 	"R T 83 64"
+		"ExitPanelSkillPoints" 	"R T_SkillPoints 83 64"
+
+		"Sprint" 	"C B 251 50"
+		"SprintMagicBelt" "C B_Belt 251 50"
+
+		"MagicPower" 	"L T 219 44"
+		"MagicPowerMagicBelt" "L T 219 44"
+
+		"LifeLeanna"		"L T 81 92"			//NEW
+
+		"CrystalDistance"	"L T 71 71"			//NEW
+		
+		"LifeAdrenaline" 	"L B 65 216"			//NEW
+		"LifeAdrenalineMagicBelt" "L B 65 216"	//NEW
+		
+		"Mana"	"R B 65 216"					//NEW
+		"ManaMagicBelt"	"R B 65 216"				//NEW
+		
+		"SpellIndicator"	"R B 82 67"			
+		"SpellIndicatorMagicBelt"	"R B 82 67"
+		
+		"Inventory" 	"C_LifeAdrenaline_Mana B 668 234" 
+		"Equipment" 	"Z_Skills B_Skills 217 27" // Z == Aligned with Right Edge ( rappel )
+		"Skills" 	"Z_Inventory B_Inventory 217 188" // Z == Aligned with Right Edge ( resultant, skills, tabs 187 )
+
+		"Altar" "A_Inventory B_Inventory 474 340"
+		
+
+		
+		"MagicBelt" 	"C B 673 89"
+		"Belt"		"C B 479 86"  
+
+		"MainMenuWindows"		"50 50 0 0"
+
+		"LoadingHint" 			"C B 730 175"			// Hint text box for loading screen
+
+		"loading_text_title_gilles" 	"0 0 2 00 50"			// Chapter x
+		"gilles_name" 			"400 0 200 50"			// Chapter title
+		"loading_text_gilles"		"200 150 400 400"		// Chapter text
+		
+		"loading_text_title_e3_l06_l09"	"40 120 800 600"
+		"e3_l06_l09_name" 		"159 96 800 600"		// Chapter title
+		"loading_text_e3_l06_l09"	"C 500 750 175"			// Chapter text
+		
+		//PROLOGUE
+		"loading_text_title_L00"	"45 170 800 600"
+		"L00_name" 			"159 96 800 600"		// Chapter title
+		"loading_text_L00"		"C B 700 150"			// Chapter text
+		
+		//CHAP1
+		"loading_text_title_L01_A"	"40 40 800 600"
+		"L01_A_name" 			"159 96 800 600"		// Chapter title
+		"loading_text_L01_A"		"C B 730 150"			// Chapter text
+		
+		"loading_text_title_L02_A"	"40 40 800 600"
+		"L02_A_name" 			"159 96 800 600"
+		"loading_text_L02_A"		"C B 730 150"		
+		
+		//CHAP2
+		"loading_text_title_L02_B1"	"70 40 800 600"
+		"L02_B1_name" 			"205 96 800 600"		// Chapter title
+		"loading_text_L02_B1"		"C B 650 150"			// Chapter text	
+		
+		"loading_text_title_L02_B2"	"40 40 800 600"
+		"L02_B2_name" 			"190 96 800 600"
+		"loading_text_L02_B2"		"C B 650 150"
+		
+		//CHAP3
+		"loading_text_title_L03_A"	"40 40 800 600"
+		"L03_A_name" 			"159 96 800 600"		// Chapter title
+		"loading_text_L03_A"		"C B 650 160"			// Chapter text
+		
+		"loading_text_title_L03_B"	"40 40 800 600"
+		"loading_text_L03_B"		"C B 730 150"		
+		
+		"loading_text_title_L03_C"	"40 40 800 600"
+		"loading_text_L03_C"		"C B 730 150"	
+			
+		"loading_text_title_L04_A"	"40 40 800 600"
+		"loading_text_L04_A"		"C B 730 150"
+		
+		//CHAP4
+		"loading_text_title_L04_B"	"40 40 800 600"
+		"L04_B_name" 			"159 96 800 600"		// Chapter title
+		"loading_text_L04_B"		"C B 730 155"			// Chapter text
+
+		//CHAP5
+		"loading_text_title_L05_A"	"90 30 800 600"
+		"L05_A_name" 			"159 96 800 600"		// Chapter title
+		"loading_text_L05_A"		"C B 730 145"			// Chapter text
+		
+		"loading_text_title_L05_B"	"40 40 800 600"
+		"loading_text_L05_B"		"C B 730 145"		
+		
+		"loading_text_title_L05_C"	"40 40 800 600"
+		"loading_text_L05_C"		"C B 730 145"		
+	
+		"loading_text_title_L07_A"	"40 40 800 600"
+		"loading_text_L07_A"		"C B 730 145"		
+	
+		"loading_text_title_L07_B"	"40 40 800 600"
+		"loading_text_L07_B"		"C B 730 145"
+		
+		//CHAP6
+		"loading_text_title_L08_A1"	"40 40 800 600"
+		"L08_A1_name" 			"200 100 800 600"		// Chapter title
+		"loading_text_L08_A1"		"C B 730 160"			// Chapter text
+	
+		"loading_text_title_L08_A2"	"40 40 800 600"
+		"loading_text_L08_A2"		"C B 730 145"		
+	
+		"loading_text_title_L08_B"	"40 40 800 600"
+		"loading_text_L08_B"		"C B 730 145"
+		
+		//CHAP7
+		"loading_text_title_L09_A"	"40 40 800 600"
+		"L09_A_name" 			"200 96 800 600"		// Chapter title
+		"loading_text_L09_A"		"C B 730 125"			// Chapter text
+	
+		"loading_text_title_L09_B"	"40 40 800 600"
+		"loading_text_L09_B"		"C B 730 125"		
+	
+		"loading_text_title_L09_C" 	"40 40 800 600"
+		"loading_text_L09_C" 		"C B 730 125"
+	
+		"loading_text_title_L09_D" 	"40 40 800 600"
+		"loading_text_L09_D" 		"C B 730 125"	
+	
+		"loading_text_title_L06_A" 	"40 40 800 600"
+		"loading_text_L06_A" 		"C B 730 125"	
+	
+		"loading_text_title_L06_B" 	"40 40 800 600"
+		"loading_text_L06_B" 		"C B 730 125"	
+	
+		"loading_text_title_L06_C" 	"40 40 800 600"
+		"loading_text_L06_C" 		"C B 730 125"
+	
+		"loading_text_title_L06_D" 	"40 40 800 600"
+		"loading_text_L06_D" 		"C B 730 125"
+		
+		//CHAP8
+		"loading_text_title_L10_A"	"40 40 800 600"
+		"L10_A_name" 			"200 96 750 600"		// Chapter title
+		"loading_text_L10_A"		"C B 730 150"		// Chapter text
+	
+		"loading_text_title_L10_B" 	"40 40 750 600"
+		"loading_text_L10_B" 		"C B 730 1505"
+	
+		"loading_text_title_L10_C" 	"40 40 750 600"
+		"loading_text_L10_C" 		"C B 730 150"
+		
+		//CHAP9
+		"loading_text_title_L11_A"	"40 40 800 600"
+		"L11_A_name" 			"200 96 800 600"		// Chapter title
+		"loading_text_L11_A"		"C B 700 165"			// Chapter text
+	
+		"loading_text_title_L11_B1" 	"40 40 800 600"
+		"loading_text_L11_B1" 		"C B 730 175"	
+	
+		"loading_text_title_L11_B2" 	"40 40 800 600"
+		"loading_text_L11_B2" 		"C B 730 175"	
+	
+		"loading_text_title_L11_C" 	"40 40 800 600"
+		"loading_text_L11_C" 		"C B 730 175"
+		
+		//EPILOGUE
+		"loading_text_title_L12_A"	"40 90 700 600"
+		"loading_text_L12_A"		"C B 650 140"		// Chapter text
+	
+		"loading_text_title_L12_B" 	"40 40 700 600"
+		"loading_text_L12_B" 		"C B 730 120"	
+
+		"loading_text_title_L12_C" 	"40 40 700 600"
+		"loading_text_L12_C" 		"C B 730 120"
+	}
+	
+	
+	///////////////////////////////////////////////////////////////////////////////////////////////////////////////"hud1024x720"
+
+	"hud1024x720"
+	{
+		"Objectives" 	"C B_Belt 470 502"
+
+		"Tutorial" 	"C B_TutorialB 500 300" // Where tutorial is displayed
+		"TutorialB" 	"C B 500 350"		// just to help setting up the tutorial panel
+		
+		"Stealth"	"C C 56 56"
+		"Hint2" 	"C B_Stealth 512 180"
+
+		"Combine" 	"C 150 667 102"
+
+		"SkillPoints" 		"R T 134 96"
+		"ExitPanel" 		"R T 115 90"
+		"ExitPanelSkillPoints"	"R T_SkillPoints 115 90"
+		"Sprint" 	"C B 321 50"
+		"SprintMagicBelt" "C B_Belt 321 50"
+
+		"MagicPower" 	"L T 219 44"
+		"MagicPowerMagicBelt" "L T 219 44"
+
+		"LifeLeanna"		"L T 106 120"			//NEW
+
+		"CrystalDistance"	"L T 84 86"			//NEW
+		
+		"LifeAdrenaline" 	"L B 90 272"			//NEW
+		"LifeAdrenalineMagicBelt" "L B 82 272"			//NEW
+		
+//		"Weaponindicator"	"L B 86 67"			//NEW		
+//		"WeaponindicatorMagicBelt"	"L B 82 67"		//NEW
+		
+		"Mana"	"R B 82 272"					//NEW
+		"ManaMagicBelt"	"R B 82 272"				//NEW
+		
+		"SpellIndicator"	"R B 82 67"			//NEW
+		"SpellIndicatorMagicBelt"	"R B 82 67"		//NEW
+		
+//		"Inventory" "C_LifeAdrenaline_Mana B 608 284"
+//		"InfoPanel" "R_Mana B 281 272"
+
+		"Inventory" "C_LifeAdrenaline_Mana B 862 300" // + Infopanel
+		"Skills" "Z_Inventory B_Inventory 283 166" // Z == Aligned with Right Edge
+		"Equipment" "Z_Skills B_Skills 283 108" // Z == Aligned with Right Edge
+
+		"Altar" "A_Inventory B_Inventory 608 436"
+		
+
+		
+		"MagicBelt" 	"C B 864 89"
+		"Belt"		"C B 614 109"
+
+		"MainMenuWindows"		"50 50 0 0"
+
+		"LoadingHint" 			"C B 860 140"		// Hint text box for loading screen
+
+		"loading_text_title_gilles" 	"0 0 200 50"		// Chapter x
+		"gilles_name" 			"400 0 200 50"		// Chapter title
+		"loading_text_gilles"		"200 150 400 400"	// Chapter text
+
+		
+		"loading_text_title_e3_l06_l09"	"49 49 1024 720"
+		"e3_l06_l09_name" 		"208 120 1024 720"		// Chapter title
+		"loading_text_e3_l06_l09"	"C 590 850 150"			// Chapter text
+		
+		//PROLOGUE
+		"loading_text_title_L00"	"58 217 1024 422"
+		"L00_name" 			"80 245 1024 720"		// Chapter title
+		"loading_text_L00"		"C B 850 160"
+		
+		//CHAP1
+		"loading_text_title_L01_A"	"70 35 1024 720"
+		"L01_A_name" 			"270 105 1024 720"		// Chapter title
+		"loading_text_L01_A"		"C B 900 170"			// Chapter text
+		
+		"loading_text_title_L02_A"	"49 49 1024 720"
+		"L02_A_name" 			"208 120 1024 720"
+		"loading_text_L02_A"		"C B 900 170"	
+		
+		//CHAP2
+		"loading_text_title_L02_B1"	"130 5 944 600"
+		"L02_B1_name" 			"305 80 1024 720"		// Chapter title
+		"loading_text_L02_B1"		"C B 860 160"			// Chapter text	
+	
+		"loading_text_title_L02_B2"	"40 40 800 600"
+		"L02_B2_name" 			"208 120 1024 720"
+		"loading_text_L02_B2"		"C B 860 160"
+		
+		//CHAP3
+		"loading_text_title_L03_A"	"40 40 800 600"
+		"L03_A_name" 			"208 120 1024 720"		// Chapter title
+		"loading_text_L03_A"		"C B 825 160"			// Chapter text
+	
+		"loading_text_title_L03_B"	"40 40 800 600"
+		"loading_text_L03_B"		"C B 850 160"		
+	
+		"loading_text_title_L03_C"	"40 40 800 600"
+		"loading_text_L03_C"		"C B 850 160"		
+	
+		"loading_text_title_L04_A"	"40 40 800 600"
+		"loading_text_L04_A"		"C B 850 160"
+		
+		//CHAP4
+		"loading_text_title_L04_B"	"40 30 800 600"
+		"L04_B_name" 			"208 110 1024 720"		// Chapter title
+		"loading_text_L04_B"		"C B 810 190"			// Chapter text
+
+		//CHAP5
+		"loading_text_title_L05_A"	"140 30 800 600"
+		"L05_A_name" 			"170 120 1024 720"		// Chapter title
+		"loading_text_L05_A"		"C B 915 160"			// Chapter text
+		
+		"loading_text_title_L05_B"	"40 40 800 600"
+		"loading_text_L05_B"		"C B 885 160"		
+		
+		"loading_text_title_L05_C"	"40 40 800 600"
+		"loading_text_L05_C"		"C B 885 160"			
+		
+		"loading_text_title_L07_A"	"40 40 800 600"
+		"loading_text_L07_A"		"C B 885 160"		
+		
+		"loading_text_title_L07_B"	"40 40 800 600"
+		"loading_text_L07_B"		"C B 885 160"	
+		
+		//CHAP6
+		"loading_text_title_L08_A1"	"40 40 800 600"
+		"L08_A1_name" 			"208 120 1024 720"		// Chapter title
+		"loading_text_L08_A1"		"C B 880 160"			// Chapter text
+		
+		"loading_text_title_L08_A2"	"40 40 800 600"
+		"loading_text_L08_A2"		"C B 880 160"		
+		
+		"loading_text_title_L08_B"	"40 40 800 600"
+		"loading_text_L08_B"		"C B 880 160"
+		
+		//CHAP7
+		"loading_text_title_L09_A"	"40 40 800 600"
+		"L09_A_name" 			"208 120 1024 720"		// Chapter title
+		"loading_text_L09_A"		"C B 872 140"			// Chapter text
+		
+		"loading_text_title_L09_A"	"40 40 800 600"
+		"loading_text_L09_A"		"C B 872 140"
+		
+		"loading_text_title_L09_B"	"40 40 800 600"
+		"loading_text_L09_B"		"C B 872 140"	
+		
+		"loading_text_title_L09_C" 	"40 40 800 600"
+		"loading_text_L09_C" 		"C B 872 140"
+		
+		"loading_text_title_L09_D" 	"40 40 800 600"
+		"loading_text_L09_D" 		"C B 872 140"	
+	
+		"loading_text_title_L06_A" 	"40 40 800 600"
+		"loading_text_L06_A" 		"C B 872 140"	
+	
+		"loading_text_title_L06_B" 	"40 40 800 600"
+		"loading_text_L06_B" 		"C B 872 140"	
+		
+		"loading_text_title_L06_C" 	"40 40 800 600"
+		"loading_text_L06_C" 		"C B 872 140"
+		
+		"loading_text_title_L06_D" 	"40 40 800 600"
+		"loading_text_L06_D" 		"C B 872 140"
+		
+		//CHAP8
+		"loading_text_title_L10_A"	"40 40 800 600"
+		"L10_A_name" 			"208 120 1024 720"		// Chapter title
+		"loading_text_L10_A"		"C B 760 190"			// Chapter text
+		
+		"loading_text_title_L10_B" 	"40 40 800 600"
+		"loading_text_L10_B" 		"C B 760 190"	
+		
+		"loading_text_title_L10_C" 	"40 40 800 600"
+		"loading_text_L10_C" 		"C B 760 190"	
+		
+		//CHAP9
+		"loading_text_title_L11_A"	"50 50 800 600"
+		"L11_A_name" 			"208 120 1024 720"		// Chapter title
+		"loading_text_L11_A"		"C B 760 200"			// Chapter text
+	
+		"loading_text_title_L11_B1" 	"50 50 800 600"
+		"loading_text_L11_B1" 		"C B 760 200"		
+	
+		"loading_text_title_L11_B2" 	"50 50 800 600"
+		"loading_text_L11_B2" 		"C B 760 200"		
+		
+		"loading_text_title_L11_C" 	"50 50 800 600"
+		"loading_text_L11_C" 		"C B 760 200"	
+		
+		//EPILOGUE
+		
+		"loading_text_title_L12_A"	"75 90 800 600"
+		"loading_text_L12_A"		"C B 845 140"			// Chapter text
+	
+		"loading_text_title_L12_B" 	"170 80 800 600"
+		"loading_text_L12_B" 		"C B 845 140"		
+	
+		"loading_text_title_L12_C" 	"170 80 800 600"
+		"loading_text_L12_C" 		"C B 845 140"	
+	}
+	
+	
+	
+	
+	
+	//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////hud1280x960
+		
+	"hud1280x960" 
+	{
+		"Objectives" 	"C B_Belt 560 627"
+
+		"Tutorial" 	"C B_TutorialB 500 300" // Where tutorial is displayed
+		"TutorialB" 	"C B 500 350"		// just to help setting up the tutorial panel
+		
+		"Stealth" 	"C C 70 71"
+		"Hint2" 	"C B_Stealth 640 240"
+
+		"Combine" 	"C 150 803 126"
+
+		"SkillPoints" 	"R T 150 100"
+		"ExitPanel" 	"R T 130 101"
+		"ExitPanelSkillPoints" 	"R T_SkillPoints 130 101"
+
+		"Sprint" 	"C B 404 75"
+		"SprintMagicBelt" "C B_Belt 404 75"
+
+		"MagicPower" 	"L T 219 44"
+		"MagicPowerMagicBelt" "L T 219 44"
+
+		"LifeLeanna"		"L T 130 149"			//NEW
+
+		"CrystalDistance"	"L T 115 116"			//NEW
+		
+		"LifeAdrenaline" 		"L B 102 340"			//NEW
+		"LifeAdrenalineMagicBelt" 	"L B 102 340"	//NEW
+		
+//		"Weaponindicator"		"L B 86 67"			//UNUSED		
+//		"WeaponindicatorMagicBelt"	"L B 82 67"		//UNUSED
+		
+		"Mana"	"R B 102 340"					//NEW
+		"ManaMagicBelt"	"R B 102 340"				//NEW
+		
+		"SpellIndicator"	"R B 102 88"			
+		"SpellIndicatorMagicBelt"	"R B 102 88"
+		
+//		"Inventory"	"C_LifeAdrenaline_Mana B 608 284"
+//		"InfoPanel" 	"R_Mana B 281 272"
+		"Inventory" 	"C_LifeAdrenaline_Mana B 1068 377" // + Infopanel ( ratelier + info )
+		"Equipment" 	"Z_Skills B_Skills 344  44" // Z == Aligned with Right Edge ( rappel )
+		"Skills" 	"Z_Inventory B_Inventory 345 300" // Z == Aligned with Right Edge ( resultant, skills, tabs )
+
+		"Altar" "A_Inventory B_Inventory 765 543"
+		
+
+		
+		"MagicBelt" 	"C B 1077 142"
+		"Belt"		"C B 766 126"
+
+		"MainMenuWindows"		"50 50 0 0"
+
+		"LoadingHint" 			"C B 1075 230"				// Hint text box for loading screen
+
+		"loading_text_title_gilles" 	"0 0 2 00 50"				// Chapter x
+		"gilles_name" 			"400 0 200 50"				// Chapter title
+		"loading_text_gilles"		"200 150 400 400"			// Chapter text
+
+		"loading_text_title_L00"	"69 B 1280 627"
+		"L00_name" 			"80 245 1280 960"		// Chapter title
+		"loading_text_L00"		"C B 1100 205"
+		
+		"loading_text_title_e3_l06_l09"	"40 100 1280 960"
+		"e3_l06_l09_name" 		"159 96 1280 960"			// Chapter title
+		"loading_text_e3_l06_l09"	"C 725 1000 900"			// Chapter text
+		
+		
+		
+		//CHAP1
+		"loading_text_title_L01_A"	"87 43 1280 960"
+		"L01_A_name" 			"337 132 1280 960"			// Chapter title
+		"loading_text_L01_A"		"C B 1000 235"				// Chapter text
+		
+		"loading_text_title_L02_A"	"40 60 1280 960"
+		"L02_A_name" 			"199 136 1280 960"
+		"loading_text_L02_A"		"C B 1000 235"	
+		
+		//CHAP2
+		"loading_text_title_L02_B1"	"87 60 1280 960"
+		"L02_B1_name" 			"337 155 1280 960"			// Chapter title
+		"loading_text_L02_B1"		"C B 1000 235"			// Chapter text	
+		
+		"loading_text_title_L02_B2"	"87 60 1280 960"
+		"L02_B2_name" 			"337 155 1280 960"
+		"loading_text_L02_B2"		"C B 1000 235"
+		
+		//CHAP3
+		"loading_text_title_L03_A"	"40 60 1280 960"
+		"L03_A_name" 			"290 150 1280 960"			// Chapter title
+		"loading_text_L03_A"		"C B 1100 225"			// Chapter text
+		
+		"loading_text_title_L03_B"	"40 60 1280 960"
+		"loading_text_L03_B"		"C B 1100 225"		
+		
+		"loading_text_title_L03_C"	"40 60 1280 960"
+		"loading_text_L03_C"		"C B 1100 225"		
+		
+		"loading_text_title_L04_A"	"40 60 1280 960"
+		"loading_text_L04_A"		"C B 1100 225"
+		
+		//CHAP4
+		"loading_text_title_L04_B"	"40 60 1280 960"
+		"L04_B_name" 			"250 150 1280 960"			// Chapter title
+		"loading_text_L04_B"		"C B 980 235"			// Chapter text
+
+		//CHAP5
+		"loading_text_title_L05_A"	"145 100 1280 960"
+		"L05_A_name" 			"335 190 1280 960"			// Chapter title
+		"loading_text_L05_A"		"C B 1000 235"			// Chapter text
+		
+		"loading_text_title_L05_B"	"145 100 1280 960"
+		"loading_text_L05_B"		"C B 1000 235"		
+		
+		"loading_text_title_L05_C"	"145 100 1280 960"
+		"loading_text_L05_C"		"C B 1000 235"		
+		
+		"loading_text_title_L07_A"	"145 100 1280 960"
+		"loading_text_L07_A"		"C B 1000 235"		
+		
+		"loading_text_title_L07_B"	"145 100 1280 960"
+		"loading_text_L07_B"		"C B 1000 235"
+		
+		//CHAP6
+		"loading_text_title_L08_A1"	"40 60 1280 960"
+		"L08_A1_name" 			"250 150 1280 960"			// Chapter title
+		"loading_text_L08_A1"		"C B 1000 235"			// Chapter text
+		
+		"loading_text_title_L08_A2"	"40 60 1280 960"
+		"loading_text_L08_A2"		"C B 1000 235"		
+		
+		"loading_text_title_L08_B"	"40 60 1280 960"
+		"loading_text_L08_B"		"C B 1000 235"
+		
+		//CHAP7
+		"loading_text_title_L09_A"	"40 60 1280 960"
+		"L09_A_name" 			"250 150 1280 960"			// Chapter title
+		"loading_text_L09_A"		"C B 1075 185"		// Chapter text
+		
+		"loading_text_title_L09_A"	"40 60 1280 960"
+		"loading_text_L09_A"		"C B 1075 185"
+		
+		"loading_text_title_L09_B"	"40 60 1280 960"
+		"loading_text_L09_B"		"C B 1075 185"	
+		
+		"loading_text_title_L09_C" 	"40 60 1280 960"
+		"loading_text_L09_C" 		"C B 1075 185"
+		
+		"loading_text_title_L09_D" 	"40 60 1280 960"
+		"loading_text_L09_D" 		"C B 1075 185"	
+		
+		"loading_text_title_L06_A" 	"40 60 1280 960"
+		"loading_text_L06_A" 		"C B 1075 185"		
+		
+		"loading_text_title_L06_B" 	"40 60 1280 960"
+		"loading_text_L06_B" 		"C B 1075 185"	
+		
+		"loading_text_title_L06_C" 	"40 60 1280 960"
+		"loading_text_L06_C" 		"C B 1075 185"
+		
+		"loading_text_title_L06_D" 	"40 60 1280 960"
+		"loading_text_L06_D" 		"C B 1075 185"
+		
+		//CHAP8
+		"loading_text_title_L10_A"	"40 60 1280 960"
+		"L10_A_name" 			"250 150 1280 960"			// Chapter title
+		"loading_text_L10_A"		"C B 1000 240"			// Chapter text
+		
+		"loading_text_title_L10_B" 	"40 60 1280 960"
+		"loading_text_L10_B" 		"C B 1000 240"
+		
+		"loading_text_title_L10_C" 	"40 60 1280 960"
+		"loading_text_L10_C" 		"C B 1000 240"
+		
+		//CHAP9
+		"loading_text_title_L11_A"	"40 60 1280 960"
+		"L11_A_name" 			"250 150 1280 960"			// Chapter title
+		"loading_text_L11_A"		"C B 1075 245"		// Chapter text
+		
+		"loading_text_title_L11_B1" 	"130 90 1280 960"
+		"loading_text_L11_B1" 		"C B 1075 245"	
+		
+		"loading_text_title_L11_B2" 	"130 90 1280 960"
+		"loading_text_L11_B2" 		"C B 1075 245"	
+		
+		"loading_text_title_L11_C" 	"130 90 1280 960"
+		"loading_text_L11_C" 		"C B 1075 245"
+		
+		//EPILOGUE
+		"loading_text_title_L12_A"	"50 150 1280 960"
+		"loading_text_L12_A"		"C B 1075 185"			// Chapter text
+		
+		"loading_text_title_L12_B" 	"199 136 1280 960"
+		"loading_text_L12_B" 		"C B 1075 185"		
+		
+		"loading_text_title_L12_C" 	"199 136 1280 960"
+		"loading_text_L12_C" 		"C B 1075 185"
+	}
+
+
+
+
+
+
+
+
+"hud1600x1200"
+	{
+		"Objectives" 	"C B_Belt 705 782"
+
+		"Tutorial" 	"C B_TutorialB 500 300" // Where tutorial is displayed
+		"TutorialB" 	"C B 500 350"		// just to help setting up the tutorial panel
+		
+		"Stealth" 	"C C 86 86"
+		"Hint2" 	"C B_Stealth 800 300"
+
+		"Combine" 	"C 250 1013 158"
+
+		"SkillPoints" 		"R T 179 123"
+		"ExitPanel" 		"R T 166 127"
+		"ExitPanelSkillPoints" 	"R T_SkillPoints 166 127"
+
+		"Sprint" 	"C B 502 100"
+		"SprintMagicBelt" "C B_Belt 404 100"
+
+		"MagicPower" 	"L T 219 44"
+		"MagicPowerMagicBelt" "L T 219 44"
+		
+
+		"LifeLeanna"		"L T 162 185"			//NEW
+
+		"CrystalDistance"	"L T 141 142"			//NEW
+		
+		"LifeAdrenaline" 	"L B 128 425"			//NEW
+		"LifeAdrenalineMagicBelt" "L B 128 425"	//NEW
+		
+//		"Weaponindicator"	"L B 86 67"			//UNUSED		
+//		"WeaponindicatorMagicBelt"	"L B 82 67"		//UNUSED
+		
+		"Mana"	"R B 128 425"					//NEW
+		"ManaMagicBelt"	"R B 128 425"				//NEW
+		
+		"SpellIndicator"	"R B 102 88"			
+		"SpellIndicatorMagicBelt"	"R B 102 88"
+		
+//		"Inventory"	"C_LifeAdrenaline_Mana B 608 400"
+//		"InfoPanel" 	"R_Mana B 281 272"
+		"Inventory" 	"C_LifeAdrenaline_Mana B 1340 469 " // + Infopanel ( ratelier + belt )
+		"Equipment" 	"Z_Skills B_Skills 436 109" // Z == Aligned with Right Edge ( rappel )
+		"Skills" 	"Z_Inventory B_Inventory 436 321" // Z == Aligned with Right Edge ( resultant, skills )
+
+		"Altar" "A_Inventory B_Inventory 946 678"
+		
+
+		
+		"MagicBelt" 	"C B 1344 180"
+		"Belt"		"C B 958 169"
+
+		"MainMenuWindows"		"50 50 0 0"
+
+		"LoadingHint" 			"C B 1300 290"			// Hint text box for loading screen
+
+		"loading_text_title_gilles" 	"0 0 2 00 50"			// Chapter x
+		"gilles_name" 			"400 0 200 50"			// Chapter title
+		"loading_text_gilles"		"200 150 400 400"		// Chapter text
+
+		"loading_text_title_L00"	"95 450 1600 1200"
+		"L00_name" 			"159 96 800 600"		// Chapter title
+		"loading_text_L00"		"C B 1300 260"			// Chapter text
+		
+		"loading_text_title_e3_l06_l09"	"40 40 1600 1200"
+		"e3_l06_l09_name" 		"159 96 1600 1200"		// Chapter title
+		"loading_text_e3_l06_l09"	"C B 1300 260"	
+				
+		//CHAP1
+		"loading_text_title_L01_A"	"140 60 1280 960"			// Chapter x
+		"L01_A_name" 			"360 156 1280 960"			// Chapter title
+		"loading_text_L01_A"		"C B 1200 280"			// Chapter text
+		
+		"loading_text_title_L02_A"	"40 60 1280 960"
+		"L02_A_name" 			"260 156 1280 960"
+		"loading_text_L02_A"		"C B 1300 260"	
+		
+		//CHAP2
+		"loading_text_title_L02_B1"	"180 55 1280 960"
+		"L02_B1_name" 			"400 170 1280 960"			// Chapter title
+		"loading_text_L02_B1"		"C B 1200 300"			// Chapter text	
+		
+		"loading_text_title_L02_B2"	"40 60 1280 960"
+		"L02_B2_name" 			"260 156 1280 960"
+		"loading_text_L02_B2"		"C B 1300 300"
+		
+		//CHAP3
+		"loading_text_title_L03_A"	"160 60 1280 960"
+		"L03_A_name" 			"390 160 1280 960"			// Chapter title
+		"loading_text_L03_A"		"C B 1300 260"			// Chapter text
+		
+		"loading_text_title_L03_B"	"40 60 1280 960"
+		"loading_text_L03_B"		"C B 1300 260"		
+		
+		"loading_text_title_L03_C"	"40 60 1280 960"
+		"loading_text_L03_C"		"C B 1300 260"		
+		
+		"loading_text_title_L04_A"	"40 60 1280 960"
+		"loading_text_L04_A"		"C B 1300 260"
+		
+		//CHAP4
+		"loading_text_title_L04_B"	"160 20 1280 960"
+		"L04_B_name" 			"390 116 1280 960"			// Chapter title
+		"loading_text_L04_B"		"C B 1300 290"			// Chapter text
+
+		//CHAP5
+		"loading_text_title_L05_A"	"140 60 1280 960"
+		"L05_A_name" 			"370 156 1280 960"			// Chapter title
+		"loading_text_L05_A"		"C B 1200 280"			// Chapter text
+		
+		"loading_text_title_L05_B"	"40 60 1280 960"
+		"loading_text_L05_B"		"C B 1300 300"		
+		
+		"loading_text_title_L05_C"	"40 60 1280 960"
+		"loading_text_L05_C"		"C B 1300 300"		
+		
+		"loading_text_title_L07_A"	"40 60 1280 960"
+		"loading_text_L07_A"		"C B 1300 300"		
+		
+		"loading_text_title_L07_B"	"40 60 1280 960"
+		"loading_text_L07_B"		"C B 1300 300"
+		
+		//CHAP6
+		"loading_text_title_L08_A1"	"160 60 1280 960"
+		"L08_A1_name" 			"390 160 1280 960"			// Chapter title
+		"loading_text_L08_A1"		"C B 1200 280"			// Chapter text
+		
+		"loading_text_title_L08_A2"	"40 60 1280 960"
+		"loading_text_L08_A2"		"C B 1300 260"		
+		
+		"loading_text_title_L08_B"	"40 60 1280 960"
+		"loading_text_L08_B"		"C B 1300 260"
+		
+		//CHAP7
+		"loading_text_title_L09_A"	"160 60 1280 960"
+		"L09_A_name" 			"390 160 1280 960"			// Chapter title
+		"loading_text_L09_A"		"C B 1300 230"			// Chapter text
+		
+		
+		"loading_text_title_L09_B"	"40 60 1280 960"
+		"loading_text_L09_B"		"C B 1300 230"	
+		
+		"loading_text_title_L09_C" 	"40 60 1280 960"
+		"loading_text_L09_C" 		"C B 1300 230"
+		
+		"loading_text_title_L09_D" 	"40 60 1280 960"
+		"loading_text_L09_D" 		"C B 1300 230"	
+		
+		"loading_text_title_L06_A" 	"40 60 1280 960"
+		"loading_text_L06_A" 		"C B 1300 230"	
+		
+		"loading_text_title_L06_B" 	"40 60 1280 960"
+		"loading_text_L06_B" 		"C B 1300 230"		
+		
+		"loading_text_title_L06_C" 	"40 60 1280 960"
+		"loading_text_L06_C" 		"C B 1300 230"
+		
+		"loading_text_title_L06_D" 	"40 60 1280 960"
+		"loading_text_L06_D" 		"C B 1300 230"
+		
+		//CHAP8
+		"loading_text_title_L10_A"	"160 60 1280 960"
+		"L10_A_name" 			"390 160 1280 960"			// Chapter title
+		"loading_text_L10_A"		"C B 1200 280"			// Chapter text
+		
+		"loading_text_title_L10_B" 	"40 60 1280 960"
+		"loading_text_L10_B" 		"C B 1300 300"
+	
+		"loading_text_title_L10_C" 	"40 60 1280 960"
+		"loading_text_L10_C" 		"C B 1300 300"
+		
+		//CHAP9
+		"loading_text_title_L11_A"	"160 60 1280 960"
+		"L11_A_name" 			"390 160 1280 960"			// Chapter title
+		"loading_text_L11_A"		"C B 1300 300"		// Chapter text
+		
+		"loading_text_title_L11_B1" 	"40 60 1280 960"
+		"loading_text_L11_B1" 		"C B 1300 300"
+		
+		"loading_text_title_L11_B2" 	"40 60 1280 960"
+		"loading_text_L11_B2" 		"C B 1300 300"
+		
+		"loading_text_title_L11_C" 	"40 60 1280 960"
+		"loading_text_L11_C" 		"C B 1300 300"
+		
+		//EPILOGUE
+		"loading_text_title_L12_A"	"50 500 1280 960"
+		"loading_text_L12_A"		"C B 1300 220"			// Chapter text
+		
+		"loading_text_title_L12_B" 	"199 136 1280 960"
+		"loading_text_L12_B" 		"C B 1300 220"		
+		
+		"loading_text_title_L12_C" 	"199 136 1280 960"
+		"loading_text_L12_C" 		"C B 1300 220"
+	}
+}
